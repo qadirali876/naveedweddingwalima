@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naveed Walima Card</title>
+<meta name="claude:search" content="A wedding invitation for phones that is read one screen at a time. Tap Next or swipe to move from the cover to the invitation, then the Walima screen and a countdown. Emerald green and gold with a Mughal arch frame, a digital walima e-invite in story style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Marcellus&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one screen at a time inside a gold Mughal arch, emerald night around it, a fixed Back / dots / Next bar at the bottom. */
+:root{--green:#0b3d31;--green-deep:#052019;--gold:#d6b25e;--gold-bright:#f4dc9c;--ivory:#fbf5e6;--rose:#c2183a;
+--display:"Marcellus","Times New Roman",serif;--body:"Cormorant Garamond",Georgia,serif;--urdu:"Noto Nastaliq Urdu","Amiri",serif;--arabic:"Amiri","Times New Roman",serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--green-deep);color:var(--ivory);font-family:var(--body);font-size:20px;line-height:1.45;overflow:hidden}
+h1,h2{text-wrap:balance;font-weight:400;font-family:var(--display)}
+.ur{font-family:var(--urdu);direction:rtl;line-height:2.1}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold-bright);outline-offset:3px}
+.stage{height:100%;max-width:480px;margin:0 auto;display:flex;flex-direction:column;
+ background:radial-gradient(circle,rgba(214,178,94,.16) 0 1.5px,transparent 2px) 0 0/26px 26px,radial-gradient(ellipse at 50% 20%,#14594a,var(--green) 55%,var(--green-deep))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage">
+
+<style>
+.screens{flex:1;position:relative;overflow:hidden;min-height:0}
+.screen{position:absolute;inset:0;padding:18px 18px 6px;display:flex;opacity:0;visibility:hidden;transform:translateX(36px);transition:opacity .6s,transform .6s,visibility 0s .6s}
+.screen.past{transform:translateX(-36px)}
+.screen.active{opacity:1;visibility:visible;transform:none;transition:opacity .6s,transform .6s}
+.arch{flex:1;min-width:0;border:2px solid var(--gold);border-radius:222px 222px 10px 10px/190px 190px 10px 10px;box-shadow:inset 0 0 0 6px var(--green-deep),inset 0 0 0 7px rgba(214,178,94,.55),0 14px 40px rgba(0,0,0,.45);
+ background:linear-gradient(180deg,rgba(5,32,25,.75),rgba(5,32,25,.35));padding:70px 24px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;overflow-y:auto}
+.screen.active .arch>*{animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.screen.active .arch>*:nth-child(2){animation-delay:.15s}.screen.active .arch>*:nth-child(3){animation-delay:.3s}
+.screen.active .arch>*:nth-child(4){animation-delay:.45s}.screen.active .arch>*:nth-child(5){animation-delay:.6s}
+.screen.active .arch>*:nth-child(6){animation-delay:.75s}.screen.active .arch>*:nth-child(7){animation-delay:.9s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+.moon{width:74px;height:74px}
+.moon .st{animation:tw 2.4s ease-in-out infinite alternate}
+.moon .st:nth-of-type(2){animation-delay:-1.2s}
+@keyframes tw{from{opacity:.25}}
+.bism{font:400 25px var(--arabic);color:var(--gold-bright);direction:rtl}
+.big-ur{font-size:34px;color:var(--gold-bright)}
+.eyebrow{font:400 12px var(--display);letter-spacing:.34em;color:var(--gold)}
+.name{font-size:clamp(30px,9.4vw,42px);line-height:1.15;letter-spacing:.05em;color:var(--gold-bright);text-shadow:0 0 24px rgba(244,220,156,.35)}
+.rule{display:flex;align-items:center;gap:10px}
+.rule::before,.rule::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{transform:scaleX(-1)}
+.rule i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.lead{font-style:italic;max-width:27ch;color:#efe3c8}
+.hint{font:400 12px var(--display);letter-spacing:.28em;color:var(--gold);animation:nudge 1.6s ease-in-out infinite alternate!important}
+@keyframes nudge{to{transform:translateY(5px);opacity:.55}}
+.couple{width:190px;max-width:62%;flex-shrink:0}
+.ev-ur{font-size:54px;line-height:1.9;color:var(--gold-bright)}
+.ev-name{font-size:15px;letter-spacing:.42em;color:var(--gold)}
+.date{display:flex;align-items:center;gap:14px;font-family:var(--display)}
+.date b{font-size:76px;line-height:1;font-weight:400;color:var(--ivory)}
+.date span{text-align:left;font-size:14px;letter-spacing:.2em;line-height:1.7;border-left:1px solid var(--gold);padding-left:14px}
+.time{font:400 22px var(--display);color:var(--gold-bright)}
+.venue{max-width:24ch}
+.venue small{display:block;font:400 11px var(--display);letter-spacing:.3em;color:var(--gold);margin-bottom:2px}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%}
+.clock div{border:1px solid var(--gold);border-radius:999px 999px 6px 6px;padding:18px 2px 10px;background:rgba(0,0,0,.25)}
+.clock b{display:block;font:400 26px var(--display);color:var(--gold-bright);font-variant-numeric:tabular-nums}
+.clock small{font:400 9px var(--display);letter-spacing:.16em}
+</style>
+<div class="screens" id="screens">
+
+  <section class="screen active" aria-label="Cover">
+    <div class="arch">
+      <svg class="moon" viewBox="0 0 80 80" aria-hidden="true"><path d="M52 10a31 31 0 1 0 18 44A25 25 0 0 1 52 10Z" fill="#f4dc9c"/><path class="st" d="M60 26l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z" fill="#f4dc9c"/><path class="st" d="M70 12l1.4 3.4 3.4 1.4-3.4 1.4L70 22l-1.4-3.4-3.4-1.4 3.4-1.4Z" fill="#f4dc9c"/></svg>
+      <p class="bism">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+      <p class="ur big-ur">دعوتِ ولیمہ</p>
+      <div class="rule"><i></i></div>
+      <p class="eyebrow">WALIMA INVITATION</p>
+      <h1 class="name">MUHAMMAD NAVEED</h1>
+      <p class="hint">TAP NEXT TO OPEN</p>
+    </div>
+  </section>
+
+  <section class="screen" aria-label="Invitation">
+    <div class="arch">
+      <p class="eyebrow">YOU ARE INVITED</p>
+      <p class="lead">With the blessings of Allah, you and your family are warmly invited to the Walima reception of</p>
+      <h2 class="name">MUHAMMAD NAVEED</h2>
+      <svg class="couple" viewBox="0 0 240 230" role="img" aria-label="Illustration of a bride and groom">
+        <ellipse cx="120" cy="218" rx="100" ry="9" fill="#052019"/>
+        <path d="M40 215 Q38 128 78 122 Q118 128 116 215Z" fill="#fbf5e6"/>
+        <path d="M78 124 V215" stroke="#d6b25e" stroke-width="3"/>
+        <circle cx="78" cy="142" r="3" fill="#d6b25e"/><circle cx="78" cy="160" r="3" fill="#d6b25e"/><circle cx="78" cy="178" r="3" fill="#d6b25e"/>
+        <path d="M58 126 Q78 176 98 126" fill="none" stroke="#f0591a" stroke-width="7" stroke-dasharray="2 7" stroke-linecap="round"/>
+        <circle cx="78" cy="96" r="24" fill="#e2b48c"/>
+        <path d="M52 88 Q54 58 78 56 Q104 58 104 88 Q78 74 52 88Z" fill="#d6b25e"/>
+        <path d="M56 80 Q78 66 100 80" fill="none" stroke="#0b3d31" stroke-width="3"/>
+        <path d="M78 58 Q74 40 84 34 Q88 46 78 58Z" fill="#f4dc9c"/>
+        <path d="M67 97 q4 -4 8 0 M82 97 q4 -4 8 0" stroke="#3a1a12" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M70 107 q8 7 16 0" stroke="#3a1a12" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M118 215 Q126 136 162 126 Q198 136 206 215Z" fill="#a3122a"/>
+        <path d="M118 215 Q162 198 206 215" fill="none" stroke="#f4dc9c" stroke-width="6"/>
+        <path d="M124 196 Q162 180 200 196" fill="none" stroke="#d6b25e" stroke-width="2" stroke-dasharray="3 5"/>
+        <circle cx="162" cy="100" r="23" fill="#ecc19c"/>
+        <path d="M132 150 Q126 72 162 66 Q198 72 192 150 Q190 104 162 78 Q134 104 132 150Z" fill="#c2183a"/>
+        <path d="M132 150 Q126 72 162 66 Q198 72 192 150" fill="none" stroke="#f4dc9c" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>
+        <circle cx="162" cy="82" r="4" fill="#f4dc9c"/>
+        <path d="M151 101 q4 -4 8 0 M165 101 q4 -4 8 0" stroke="#3a1a12" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M155 111 q7 6 14 0" stroke="#8a1024" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <circle cx="147" cy="108" r="4" fill="#e58a8a" opacity=".6"/><circle cx="177" cy="108" r="4" fill="#e58a8a" opacity=".6"/>
+      </svg>
+      <p class="eyebrow">14 JANUARY 2027</p>
+    </div>
+  </section>
+
+  <section class="screen" aria-label="Walima">
+    <div class="arch">
+      <p class="ur ev-ur">ولیمہ</p>
+      <p class="ev-name">WALIMA</p>
+      <div class="rule"><i></i></div>
+      <div class="date"><b>14</b><span>THURSDAY<br>JANUARY<br>2027</span></div>
+      <p class="time">12:00 PM</p>
+      <p class="venue"><small>VENUE</small>Itfaq Marriage Hall</p>
+    </div>
+  </section>
+
+  <section class="screen" aria-label="Countdown">
+    <div class="arch">
+      <p class="eyebrow">COUNTING DOWN TO THE WALIMA</p>
+      <div class="clock">
+        <div><b id="cd">--</b><small>DAYS</small></div>
+        <div><b id="ch">--</b><small>HOURS</small></div>
+        <div><b id="cm">--</b><small>MINS</small></div>
+        <div><b id="cs">--</b><small>SECS</small></div>
+      </div>
+      <div class="rule"><i></i></div>
+      <p class="ur" style="font-size:20px;color:var(--gold-bright)">آپ کی تشریف آوری ہمارے لیے باعثِ مسرت ہوگی</p>
+      <p class="lead">Your presence and prayers will make our happiness complete.</p>
+    </div>
+  </section>
+
+</div>
+
+<style>
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:10px 18px 16px}
+.nav button{border-radius:999px;padding:12px 20px;font:400 13px var(--display);letter-spacing:.2em;border:1px solid var(--gold);background:none;color:var(--gold-bright);justify-self:start}
+.nav #next{justify-self:end;background:linear-gradient(180deg,var(--gold-bright),var(--gold));color:var(--green-deep);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+.nav #back[hidden]{display:block;visibility:hidden}
+.dots{display:flex;gap:7px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(214,178,94,.35);transition:all .4s}
+.dots i.on{background:var(--gold-bright);width:20px}
+</style>
+<nav class="nav" aria-label="Invitation screens">
+  <button id="back" type="button" hidden>BACK</button>
+  <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+  <button id="next" type="button">NEXT</button>
+</nav>
+
+</div>
+<script>
+(function(){
+  var screens=[].slice.call(document.querySelectorAll('.screen')),dots=document.querySelectorAll('#dots i'),
+      back=document.getElementById('back'),next=document.getElementById('next'),wrap=document.getElementById('screens'),idx=0,last=screens.length-1;
+  function show(n){
+    idx=Math.max(0,Math.min(last,n));
+    screens.forEach(function(s,i){s.classList.toggle('active',i===idx);s.classList.toggle('past',i<idx);});
+    [].forEach.call(dots,function(d,i){d.classList.toggle('on',i===idx);});
+    back.hidden=idx===0;
+    next.textContent=idx===last?'START AGAIN':'NEXT';
+  }
+  next.addEventListener('click',function(){show(idx===last?0:idx+1);});
+  back.addEventListener('click',function(){show(idx-1);});
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1);});
+
+  // tap the card to go on, swipe either way
+  var x0=null,swiped=false;
+  wrap.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;swiped=false;},{passive:true});
+  wrap.addEventListener('touchend',function(e){
+    if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;x0=null;
+    if(Math.abs(dx)>45){swiped=true;show(dx<0?idx+1:idx-1);}
+  });
+  wrap.addEventListener('click',function(){if(swiped){swiped=false;return;}if(idx<last)show(idx+1);});
+
+  // countdown to the Walima, Pakistan time
+  var target=new Date('2027-01-14T12:00:00+05:00').getTime();
+  function pad(n){return n<10?'0'+n:''+n;}
+  function tick(){
+    var s=Math.max(0,Math.floor((target-Date.now())/1000));
+    document.getElementById('cd').textContent=Math.floor(s/86400);
+    document.getElementById('ch').textContent=pad(Math.floor(s%86400/3600));
+    document.getElementById('cm').textContent=pad(Math.floor(s%3600/60));
+    document.getElementById('cs').textContent=pad(s%60);
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
